@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CircuitSimulator.Api/CircuitSimulator.Api.csproj" />
+    <Project Path="src/CircuitSimulator.Application/CircuitSimulator.Application.csproj" />
+    <Project Path="src/CircuitSimulator.Domain/CircuitSimulator.Domain.csproj" />
+    <Project Path="src/CircuitSimulator.Infrastructure/CircuitSimulator.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CircuitSimulator.Tests/CircuitSimulator.Tests.csproj" />
+  </Folder>
+</Solution>

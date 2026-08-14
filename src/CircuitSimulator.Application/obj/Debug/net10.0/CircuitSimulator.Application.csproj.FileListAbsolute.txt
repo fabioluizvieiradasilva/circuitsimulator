@@ -1,0 +1,15 @@
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\bin\Debug\net10.0\CircuitSimulator.Application.deps.json
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\bin\Debug\net10.0\CircuitSimulator.Application.dll
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\bin\Debug\net10.0\CircuitSimulator.Application.pdb
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\bin\Debug\net10.0\CircuitSimulator.Domain.dll
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\bin\Debug\net10.0\CircuitSimulator.Domain.pdb
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\obj\Debug\net10.0\CircuitSimulator.Application.csproj.AssemblyReference.cache
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\obj\Debug\net10.0\CircuitSimulator.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\obj\Debug\net10.0\CircuitSimulator.Application.AssemblyInfoInputs.cache
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\obj\Debug\net10.0\CircuitSimulator.Application.AssemblyInfo.cs
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\obj\Debug\net10.0\CircuitSimulator.Application.csproj.CoreCompileInputs.cache
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\obj\Debug\net10.0\CircuitS.07AD5A51.Up2Date
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\obj\Debug\net10.0\CircuitSimulator.Application.dll
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\obj\Debug\net10.0\refint\CircuitSimulator.Application.dll
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\obj\Debug\net10.0\CircuitSimulator.Application.pdb
+C:\Dev\projetos\CircuitSimulator\src\CircuitSimulator.Application\obj\Debug\net10.0\ref\CircuitSimulator.Application.dll
